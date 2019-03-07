@@ -33,7 +33,5 @@ https://www.googleapis.com/auth/drive,
 https://www.googleapis.com/auth/drive.metadata,
 https://www.googleapis.com/auth/gmail.settings.basic,
 https://www.googleapis.com/auth/gmail.settings.sharing,
-https://www.googleapis.com/auth/plus.login,
-https://www.googleapis.com/auth/plus.me,
 https://www.googleapis.com/auth/siteverification,
 ```
